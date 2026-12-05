@@ -39,6 +39,16 @@ An AI-powered assistant designed to help professionals analyze emails, identify 
 
 **Screenshots:** [View Project Screenshots](./assets/email-intelligence/)
 
+**Application Screenshots:**
+
+![Email Intelligence Dashboard](./assets/email-intelligence/frontpage.JPG)
+
+![Email Analysis Report](./assets/email-intelligence/Analysis%20report1.JPG)
+
+![Email Analysis Report 2](./assets/email-intelligence/analysis%20report%202.JPG)
+
+![Email Analysis History](./assets/email-intelligence/analysis%20history.JPG)
+
 ---
 
 ### Project 02 — AI Invoice Intelligence Assistant
