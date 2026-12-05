@@ -33,14 +33,16 @@ Completed — source code saved in a separate GitHub repository.
 
 ## Application Screenshots
 
-### Main Dashboard
-![Email Intelligence Dashboard](./assets/frontpage.JPG)
+## Application Screenshots
 
-### Email Analysis
-![Email Analysis Report](./assets/Analysis%20report1.JPG)
+### Main Dashboard
+![Email Intelligence Dashboard](./asset/frontpage.JPG)
+
+### Email Analysis Report
+![Email Analysis Report](./asset/Analysis%20report1.JPG)
 
 ### Additional Analysis
-![Email Analysis Report 2](./assets/analysis%20report%202.JPG)
+![Additional Email Analysis](./asset/analysis%20report%202.JPG)
 
 ### Analysis History
-![Email Analysis History](./assets/analysis%20history.JPG)
+![Email Analysis History](./asset/analysis%20history.JPG)
