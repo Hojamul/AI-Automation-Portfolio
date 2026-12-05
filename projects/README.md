@@ -43,14 +43,8 @@ Completed — source code saved in a separate GitHub repository.
 - Freight operations analytics
 
 - ## Application Screenshots
+![Shipment Dashboard](./assets/dashboard.JPG)
 
-## Application Screenshots
+![Shipment Analysis](./assets/aianalysis.JPG)
 
-### Main Dashboard
-![Shipment Intelligence Dashboard](assets/dashboard.JPG)
-
-### AI Shipment Analysis
-![AI Shipment Analysis](assets/aianalysis.JPG)
-
-### Customer Email Draft
-![Customer Email Draft](assets/customer%20email%20draft.JPG)
+![Customer Email Draft](./assets/customer%20email%20draft.JPG)
