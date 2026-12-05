@@ -30,3 +30,17 @@ Completed — source code saved in a separate GitHub repository.
 - Automated email categorization
 - Workflow automation
 - Business email analytics
+
+## Application Screenshots
+
+### Main Dashboard
+![Email Intelligence Dashboard](./assets/frontpage.JPG)
+
+### Email Analysis
+![Email Analysis Report](./assets/Analysis%20report1.JPG)
+
+### Additional Analysis
+![Email Analysis Report 2](./assets/analysis%20report%202.JPG)
+
+### Analysis History
+![Email Analysis History](./assets/analysis%20history.JPG)
