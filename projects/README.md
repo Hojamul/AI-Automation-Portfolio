@@ -44,6 +44,8 @@ Completed — source code saved in a separate GitHub repository.
 
 - ## Application Screenshots
 
+## Application Screenshots
+
 ### Main Dashboard
 ![Shipment Intelligence Dashboard](./assets/dashboard.JPG)
 
