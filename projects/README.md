@@ -47,10 +47,10 @@ Completed — source code saved in a separate GitHub repository.
 ## Application Screenshots
 
 ### Main Dashboard
-![Shipment Intelligence Dashboard](./assets/dashboard.JPG)
+![Shipment Intelligence Dashboard](assets/dashboard.JPG)
 
 ### AI Shipment Analysis
-![AI Shipment Analysis](./assets/aianalysis.JPG)
+![AI Shipment Analysis](assets/aianalysis.JPG)
 
 ### Customer Email Draft
-![Customer Email Draft](./assets/customer%20email%20draft.JPG)
+![Customer Email Draft](assets/customer%20email%20draft.JPG)
