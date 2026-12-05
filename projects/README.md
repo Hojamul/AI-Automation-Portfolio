@@ -42,9 +42,13 @@ Completed — source code saved in a separate GitHub repository.
 - Customer notification workflows
 - Freight operations analytics
 
-- ## Application Screenshots
-![Shipment Dashboard](./assets/dashboard.JPG)
+## Application Screenshots
 
-![Shipment Analysis](./assets/aianalysis.JPG)
+### Main Dashboard
+![Shipment Intelligence Dashboard](https://github.com/Hojamul/AI-Automation-Portfolio/blob/main/projects/03-shipment-intelligence/assets/dashboard.JPG)
 
-![Customer Email Draft](./assets/customer%20email%20draft.JPG)
+### AI Shipment Analysis
+![AI Shipment Analysis](https://github.com/Hojamul/AI-Automation-Portfolio/blob/main/projects/03-shipment-intelligence/assets/aianalysis.JPG)
+
+### Customer Email Draft
+![Customer Email Draft](https://github.com/Hojamul/AI-Automation-Portfolio/blob/main/projects/03-shipment-intelligence/assets/customer%20email%20draft.JPG)  
