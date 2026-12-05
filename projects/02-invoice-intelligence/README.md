@@ -42,14 +42,16 @@ Completed — source code saved in a separate GitHub repository.
 
 - ## Application Screenshots
 
+## Application Screenshots
+
 ### Main Dashboard
-![Invoice Intelligence Dashboard](./asset/frontpage.JPG)
+![Invoice Intelligence Dashboard](./asset/dashboard.JPG)
 
-### Invoice Upload and Extraction
-![Invoice Extraction](./asset/invoice-extraction.JPG)
+### Invoice Upload and Processing
+![Invoice Upload](./asset/upload.JPG)
 
-### Invoice Validation
-![Invoice Validation](./asset/invoice-validation.JPG)
+### Invoice History
+![Invoice History](./asset/history.JPG)
 
 ### Duplicate Detection
 ![Duplicate Detection](./asset/duplicate-detection.JPG)
