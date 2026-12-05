@@ -39,3 +39,20 @@ Completed — source code saved in a separate GitHub repository.
 - Supplier management
 - Payment tracking
 - Business expense analytics
+
+- ## Application Screenshots
+
+### Main Dashboard
+![Invoice Intelligence Dashboard](./asset/frontpage.JPG)
+
+### Invoice Upload and Extraction
+![Invoice Extraction](./asset/invoice-extraction.JPG)
+
+### Invoice Validation
+![Invoice Validation](./asset/invoice-validation.JPG)
+
+### Duplicate Detection
+![Duplicate Detection](./asset/duplicate-detection.JPG)
+
+### Invoice Archive
+![Invoice Archive](./asset/invoice-archive.JPG)
