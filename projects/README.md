@@ -41,3 +41,14 @@ Completed — source code saved in a separate GitHub repository.
 - Automated shipment status monitoring
 - Customer notification workflows
 - Freight operations analytics
+
+- ## Application Screenshots
+
+### Main Dashboard
+![Shipment Intelligence Dashboard](./assets/dashboard.JPG)
+
+### AI Shipment Analysis
+![AI Shipment Analysis](./assets/aianalysis.JPG)
+
+### Customer Email Draft
+![Customer Email Draft](./assets/customer%20email%20draft.JPG)
