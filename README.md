@@ -2,9 +2,9 @@
 
 **Building practical AI applications to solve real business problems.**
 
-Welcome to my AI project portfolio. I am developing practical AI-powered applications focused on business automation, operational intelligence, document processing and workflow improvement.
+Welcome to my AI project portfolio. I develop practical AI-powered applications focused on business automation, operational intelligence, document processing and workflow improvement.
 
-My learning approach is project-based: identify a real problem, build a solution, test it and document the results.
+My approach is project-based: identify a real business problem, build a solution, test it, improve it and document the results.
 
 ## About This Portfolio
 
@@ -25,7 +25,9 @@ My focus areas:
 
 **Category:** Email & Communication Automation
 
-Capabilities:
+An AI-powered assistant designed to help professionals analyze emails, identify priorities and prepare responses.
+
+**Key capabilities:**
 - Email content analysis and summarization
 - Priority and urgency classification
 - Information extraction
@@ -33,33 +35,55 @@ Capabilities:
 - Professional email reply drafting
 - Follow-up recommendations
 
+**Project repository:** [AI Email Intelligence Assistant](https://github.com/Hojamul/email_automation) (Private)
+
+**Screenshots:** [View Project Screenshots](./assets/email-intelligence/)
+
+---
+
 ### Project 02 — AI Invoice Intelligence Assistant
 
 **Category:** Finance & Document Automation
 
-Capabilities:
-- Invoice data extraction
+An AI-powered application that extracts invoice information, checks calculations and identifies potential invoice issues.
+
+**Key capabilities:**
+- Invoice PDF and image processing
 - Vendor and customer information extraction
-- Line-item and tax calculations
-- GST arithmetic validation
+- Line-item, quantity and tax extraction
+- Arithmetic consistency checks
 - Duplicate invoice detection
-- Risk identification
+- Missing information and risk identification
 - Invoice archive and CSV reporting
+
+**Project repository:** [AI Invoice Intelligence Assistant](https://github.com/Hojamul/Invoice-Intelligence) (Private)
+
+**Screenshots:** [View Project Screenshots](./assets/invoice-intelligence/)
+
+---
 
 ### Project 03 — AI Shipment Intelligence Assistant
 
 **Category:** Logistics & Operations Automation
 
-Capabilities:
+An AI-powered freight operations assistant designed to analyze shipment updates, identify exceptions and recommend operational actions.
+
+**Key capabilities:**
 - Shipment information extraction
-- ETA revision and delay detection
+- ETA revision and potential delay detection
 - Operational exception identification
 - Priority-based action recommendations
 - Customer communication drafting
-- Canonical shipment archive
-- Analysis history and CSV reporting
+- Shipment archive and update history
+- CSV reporting
 
-## My Approach
+**Project repository:** [AI Shipment Intelligence Assistant](https://github.com/Hojamul/Shipment-ai-assistant) (Private)
+
+**Screenshots:** [View Project Screenshots](./assets/shipment-intelligence/)
+
+---
+
+## My Development Approach
 
 I believe AI should do more than generate text. It should help people understand information, identify problems, recommend decisions and reduce repetitive work.
 
@@ -83,7 +107,9 @@ My long-term goal is to build practical AI automation solutions for businesses, 
 
 ## Connect
 
-- LinkedIn: https://www.linkedin.com/in/hossain-jahir-mulla-18843561/
-- GitHub: https://github.com/Hojamul  
+- **LinkedIn:** [Hossain Jahir Mulla](https://www.linkedin.com/in/hossain-jahir-mulla-18843561/)
+- **GitHub:** [Hojamul](https://github.com/Hojamul)
+
+---
 
 **One project at a time. One real problem at a time.**
